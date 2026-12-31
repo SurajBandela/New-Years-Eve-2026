@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#08080a" />
+
+<title>New Year's Eve 2026 — Maverick Creek Villas</title>
+<meta name="description" content="A Gilded Affair — New Year's Eve at Maverick Creek Villas, 15651 Chase Hill Blvd. Thursday, December 31, 2026 from 7:00 PM onwards. Hosted by Suraj. Everyone welcome · BYOB." />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="A Gilded Affair — New Year's Eve 2026" />
+<meta property="og:description" content="Thursday, December 31, 2026 · 7:00 PM onwards · Maverick Creek Villas, 15651 Chase Hill Blvd · Hosted by Suraj · Everyone welcome, BYOB." />
+<meta name="twitter:card" content="summary" />
+<!-- After deploying, uncomment and fill in your URL:
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+-->
+
+<style>
+:root{
+  --ink:#08080a;
+  --panel-a:#16161a;
+  --panel-b:#0d0d10;
+  --gold:#c9a227;
+  --gold-bright:#eed79a;
+  --gold-deep:#8a6f2a;
+  --cream:#f2e8d5;
+  --cream-dim:rgba(242,232,213,.80);
+  --hair:rgba(201,162,39,.30);
+
+  --font-display:"Didot","Bodoni MT","Playfair Display","Hoefler Text","Baskerville",Garamond,"Times New Roman",serif;
+  --font-body:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Times New Roman",serif;
+  --font-label:"Futura","Century Gothic","Avenir Next","Gill Sans","Trebuchet MS",sans-serif;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+[hidden]{ display:none !important; }
+html{ -webkit-text-size-adjust:100%; }
+
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--cream);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.65;
+  background-color:var(--ink);
+  background-image:
+    radial-gradient(120% 80% at 50% -20%, rgba(201,162,39,.16), transparent 62%),
+    repeating-linear-gradient(45deg, rgba(201,162,39,.045) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(-45deg, rgba(201,162,39,.045) 0 1px, transparent 1px 26px);
+}
+::selection{ background:rgba(201,162,39,.35); color:#fff; }
+
+.wrap{
+  max-width:920px;
+  margin:0 auto;
+  padding:clamp(28px,6vw,64px) clamp(16px,4vw,32px) 72px;
+}
+
+/* ---------- Masthead ---------- */
+.masthead{ text-align:center; }
+
+.sunburst{
+  display:block;
+  width:min(320px,72vw);
+  height:auto;
+  margin:0 auto 4px;
+  color:var(--gold);
+  opacity:.45;
+}
+
+.eyebrow{
+  font-family:var(--font-label);
+  font-size:.68rem;
+  letter-spacing:.4em;
+  text-transform:uppercase;
+  color:rgba(242,232,213,.62);
+  margin:0 0 20px;
+}
+
+.title{
+  font-family:var(--font-display);
+  font-weight:400;
+  font-size:clamp(2.3rem,9vw,4.6rem);
+  line-height:1.02;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin:0;
+  color:var(--gold-bright);
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .title{
+    background:linear-gradient(180deg,#fbf1d2 0%,#e2c069 42%,#a8822b 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+  }
+}
+
+.subtitle{
+  font-family:var(--font-display);
+  font-size:clamp(1rem,2.6vw,1.28rem);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--cream);
+  margin:18px 0 0;
+}
+
+.roman{
+  font-family:var(--font-label);
+  font-size:.66rem;
+  letter-spacing:.5em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin:10px 0 0;
+}
+
+.lede{
+  max-width:56ch;
+  margin:18px auto 0;
+  color:var(--cream-dim);
+  font-size:1.02rem;
+  font-style:italic;
+}
+
+.host{
+  margin:22px 0 0;
+  font-family:var(--font-label);
+  font-size:.72rem;
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+
+.divider{
+  display:block;
+  width:min(340px,78vw);
+  height:auto;
+  margin:26px auto;
+  color:var(--gold);
+  opacity:.65;
+}
+
+/* ---------- Countdown ---------- */
+.countdown-wrap{ text-align:center; }
+
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:clamp(6px,2vw,14px);
+  margin:0 auto;
+}
+.count-cell{
+  min-width:clamp(62px,16vw,82px);
+  padding:12px 8px;
+  border:1px solid var(--hair);
+  background:rgba(201,162,39,.045);
+}
+.count-num{
+  display:block;
+  font-family:var(--font-display);
+  font-size:clamp(1.35rem,4.4vw,1.75rem);
+  line-height:1.1;
+  color:var(--gold-bright);
+  letter-spacing:.06em;
+  font-variant-numeric:tabular-nums;
+}
+.count-label{
+  display:block;
+  margin-top:5px;
+  font-family:var(--font-label);
+  font-size:.58rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:rgba(242,232,213,.55);
+}
+.count-note{
+  margin:14px 0 0;
+  font-family:var(--font-label);
+  font-size:.6rem;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:rgba(242,232,213,.5);
+}
+.count-done{
+  margin:0;
+  font-family:var(--font-display);
+  font-size:clamp(1.1rem,3.4vw,1.5rem);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold-bright);
+}
+
+/* ---------- Tiles ---------- */
+.section-title{
+  font-family:var(--font-display);
+  font-size:clamp(1rem,2.6vw,1.25rem);
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  color:var(--cream);
+  text-align:center;
+  margin:0 0 26px;
+}
+
+.tiles{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:clamp(12px,2vw,18px);
+  align-items:start;
+}
+@media (min-width:760px){
+  .tiles{ grid-template-columns:1fr 1fr; }
+}
+
+.tile{
+  position:relative;
+  border:1px solid var(--hair);
+  background:linear-gradient(180deg, var(--panel-a), var(--panel-b));
+  border-radius:2px;
+  transition:border-color .25s ease, box-shadow .25s ease;
+}
+.tile::after{
+  content:"";
+  position:absolute;
+  inset:5px;
+  border:1px solid rgba(201,162,39,.10);
+  pointer-events:none;
+}
+.tile:hover{
+  border-color:rgba(238,215,154,.58);
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+.tile.is-open{
+  border-color:rgba(238,215,154,.78);
+  box-shadow:0 0 24px rgba(201,162,39,.14), 0 12px 34px rgba(0,0,0,.5);
+}
+
+.tile-heading{ margin:0; }
+
+.tile-btn{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  width:100%;
+  padding:19px 22px;
+  background:none;
+  border:0;
+  color:inherit;
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.tile-btn:focus-visible{
+  outline:2px solid var(--gold-bright);
+  outline-offset:-3px;
+}
+
+.tile-num{
+  flex:0 0 auto;
+  min-width:2.6em;
+  font-family:var(--font-display);
+  font-size:1.15rem;
+  letter-spacing:.06em;
+  color:var(--gold);
+}
+.tile-label{
+  font-family:var(--font-label);
+  font-size:.72rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:var(--cream);
+}
+
+.tile-icon{
+  position:relative;
+  flex:0 0 16px;
+  width:16px;
+  height:16px;
+  margin-left:auto;
+}
+.tile-icon::before,
+.tile-icon::after{
+  content:"";
+  position:absolute;
+  background:var(--gold);
+  transition:transform .25s ease, opacity .25s ease;
+}
+.tile-icon::before{ left:0; top:7px; width:16px; height:1.5px; }
+.tile-icon::after{ left:7px; top:0; width:1.5px; height:16px; }
+.tile.is-open .tile-icon::after{ transform:scaleY(0); opacity:0; }
+
+.tile-panel{
+  margin:0 22px;
+  padding:16px 0 22px;
+  border-top:1px solid rgba(201,162,39,.20);
+  animation:reveal .28s ease-out both;
+}
+.tile-panel p{
+  margin:0 0 10px;
+  color:var(--cream-dim);
+  font-size:.98rem;
+}
+.tile-panel p:last-child{ margin-bottom:0; }
+
+@keyframes reveal{
+  from{ opacity:0; transform:translateY(-6px); }
+  to{ opacity:1; transform:none; }
+}
+
+.address{
+  font-family:var(--font-display) !important;
+  font-size:1.15rem !important;
+  letter-spacing:.08em;
+  color:var(--gold-bright) !important;
+}
+
+a{
+  color:var(--gold-bright);
+  text-decoration:none;
+  border-bottom:1px solid rgba(201,162,39,.45);
+}
+a:hover{ color:#fff; border-bottom-color:var(--gold-bright); }
+a:focus-visible{ outline:2px solid var(--gold-bright); outline-offset:2px; }
+
+/* ---------- Footer ---------- */
+.footer{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:100%;
+  text-align:center;
+  margin:8px auto 0;
+}
+.footer .divider{
+  margin:26px auto 18px;
+}
+.footer-line{
+  margin:0;
+  font-family:var(--font-label);
+  font-size:.62rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:rgba(242,232,213,.55);
+}
+.footer-line + .footer-line{ margin-top:8px; }
+.footer-toast{
+  margin:22px 0 0;
+  font-family:var(--font-display);
+  font-size:1.05rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+}
+</style>
+
+<noscript>
+  <style>
+    /* Show every panel when JavaScript is unavailable */
+    .tile-panel[hidden]{ display:block !important; }
+    .tile-icon{ display:none; }
+  </style>
+</noscript>
+</head>
+
+<body>
+<main class="wrap">
+
+  <header class="masthead">
+    <svg class="sunburst" viewBox="0 0 240 130" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+        <path d="M120 125 L10 125 M120 125 L13.8 96.5 M120 125 L24.7 70 M120 125 L42.2 47.2 M120 125 L65 29.7 M120 125 L91.5 18.8 M120 125 L120 15 M120 125 L148.5 18.8 M120 125 L175 29.7 M120 125 L197.8 47.2 M120 125 L215.3 70 M120 125 L226.2 96.5 M120 125 L230 125"/>
+        <path d="M10 125 A110 110 0 0 1 230 125"/>
+        <path d="M38 125 A82 82 0 0 1 202 125"/>
+        <path d="M66 125 A54 54 0 0 1 174 125"/>
+      </g>
+    </svg>
+
+    <p class="eyebrow">You are cordially invited to</p>
+    <h1 class="title">A Gilded Affair</h1>
+    <p class="subtitle">New Year's Eve &middot; December 31, 2026</p>
+    <p class="roman">MMXXVI &mdash; MMXXVII</p>
+
+    <p class="lede">As the clock strikes twelve, we shall bid a fond farewell to the year two thousand twenty-six, and welcome &mdash; with trumpets, champagne and considerable fanfare &mdash; the splendid arrival of two thousand twenty-seven.</p>
+
+    <p class="host">Hosted by Suraj</p>
+  </header>
+
+  <svg class="divider" viewBox="0 0 320 16" aria-hidden="true" focusable="false">
+    <g stroke="currentColor" stroke-width="1" fill="none">
+      <path d="M0 8 H128"/>
+      <path d="M192 8 H320"/>
+    </g>
+    <path d="M160 1 L167 8 L160 15 L153 8 Z" fill="currentColor"/>
+    <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
+    <circle cx="184" cy="8" r="1.6" fill="currentColor"/>
+  </svg>
+
+  <div class="countdown-wrap">
+    <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until midnight on December 31, 2026">
+      <div class="count-cell">
+        <span class="count-num" id="cd-days">000</span>
+        <span class="count-label">Days</span>
+      </div>
+      <div class="count-cell">
+        <span class="count-num" id="cd-hours">00</span>
+        <span class="count-label">Hours</span>
+      </div>
+      <div class="count-cell">
+        <span class="count-num" id="cd-mins">00</span>
+        <span class="count-label">Minutes</span>
+      </div>
+      <div class="count-cell">
+        <span class="count-num" id="cd-secs">00</span>
+        <span class="count-label">Seconds</span>
+      </div>
+    </div>
+    <p class="count-note">Until the clock strikes twelve</p>
+    <p class="count-done" id="countdown-done" hidden>Happy New Year &mdash; here's to 2027</p>
+  </div>
+
+  <svg class="divider" viewBox="0 0 320 16" aria-hidden="true" focusable="false">
+    <g stroke="currentColor" stroke-width="1" fill="none">
+      <path d="M0 8 H128"/>
+      <path d="M192 8 H320"/>
+    </g>
+    <path d="M160 1 L167 8 L160 15 L153 8 Z" fill="currentColor"/>
+    <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
+    <circle cx="184" cy="8" r="1.6" fill="currentColor"/>
+  </svg>
+
+  <h2 class="section-title">The Particulars</h2>
+
+  <div class="tiles">
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-when" aria-expanded="false" aria-controls="panel-when">
+          <span class="tile-num" aria-hidden="true">I</span>
+          <span class="tile-label">When</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-when" role="region" aria-labelledby="btn-when" hidden>
+        <p>Thursday, the thirty-first of December, in the year two thousand twenty-six.</p>
+        <p>The final night of the year and a fine night for a last hurrah before the calendar turns.</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-hour" aria-expanded="false" aria-controls="panel-hour">
+          <span class="tile-num" aria-hidden="true">II</span>
+          <span class="tile-label">The Hour</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-hour" role="region" aria-labelledby="btn-hour" hidden>
+        <p>Seven o'clock in the evening, and onward.</p>
+        <p>The doors swing open at seven; the revelry carries on until the new year is properly christened. Come when the spirit moves you.</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-where" aria-expanded="false" aria-controls="panel-where">
+          <span class="tile-num" aria-hidden="true">III</span>
+          <span class="tile-label">Where</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-where" role="region" aria-labelledby="btn-where" hidden>
+        <p>Maverick Creek Villas, Apt 1309, a gilded address for a gilded evening.</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-address" aria-expanded="false" aria-controls="panel-address">
+          <span class="tile-num" aria-hidden="true">IV</span>
+          <span class="tile-label">The Address</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-address" role="region" aria-labelledby="btn-address" hidden>
+        <p class="address">Maverick Creek Villas</p>
+        <p><a id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Maverick%20Creek%20Villas%2C%2015651%20Chase%20Hill%20Blvd" target="_blank" rel="noopener">Open in Maps &#8599;</a></p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-who" aria-expanded="false" aria-controls="panel-who">
+          <span class="tile-num" aria-hidden="true">V</span>
+          <span class="tile-label">Who's Welcome</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-who" role="region" aria-labelledby="btn-who" hidden>
+        <p>Everyone and everyone's everyone.</p>
+        <p>Bring friends, neighbours, plus-ones, and any delightful strangers you can persuade into a party mood. No separate invitation required; this one covers the lot.</p>
+      </div>
+    </div>
+
+    <div class="tile">
+      <h3 class="tile-heading">
+        <button class="tile-btn" type="button" id="btn-bring" aria-expanded="false" aria-controls="panel-bring">
+          <span class="tile-num" aria-hidden="true">VI</span>
+          <span class="tile-label">What to Bring</span>
+          <span class="tile-icon" aria-hidden="true"></span>
+        </button>
+      </h3>
+      <div class="tile-panel" id="panel-bring" role="region" aria-labelledby="btn-bring" hidden>
+        <p>Your own booze. This is a BYOE affair.</p>
+        <p>The evening supplies the company, the music and the atmosphere; you supply the tipple of your choosing. Bring a little extra if the mood takes you.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <svg class="divider" viewBox="0 0 320 16" aria-hidden="true" focusable="false">
+      <g stroke="currentColor" stroke-width="1" fill="none">
+        <path d="M0 8 H128"/>
+        <path d="M192 8 H320"/>
+      </g>
+      <path d="M160 1 L167 8 L160 15 L153 8 Z" fill="currentColor"/>
+      <circle cx="136" cy="8" r="1.6" fill="currentColor"/>
+      <circle cx="184" cy="8" r="1.6" fill="currentColor"/>
+    </svg>
+    <p class="footer-line">Maverick Creek Villas &middot; 15651 Chase Hill Blvd &middot; Apt 1309</p>
+    <p class="footer-line">December 31, 2026 &middot; 7:00 PM onwards</p>
+    <p class="footer-toast">Here's to 2027</p>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------- Accordion tiles (one open at a time) ---------------- */
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.tile-btn'));
+
+  function closeAll() {
+    buttons.forEach(function (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      if (panel) panel.hidden = true;
+      var tile = btn.closest('.tile');
+      if (tile) tile.classList.remove('is-open');
+    });
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var wasOpen = btn.getAttribute('aria-expanded') === 'true';
+      closeAll();
+      if (!wasOpen) {
+        var panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', 'true');
+        if (panel) panel.hidden = false;
+        var tile = btn.closest('.tile');
+        if (tile) tile.classList.add('is-open');
+      }
+    });
+  });
+
+  /* ---------------- Countdown to midnight, 12/31/2026 ---------------- */
+  var target = new Date(2027, 0, 1, 0, 0, 0, 0); // local midnight, ringing in 2027
+  var cd = document.getElementById('countdown');
+  var cdDone = document.getElementById('countdown-done');
+  var cells = {
+    days: document.getElementById('cd-days'),
+    hours: document.getElementById('cd-hours'),
+    mins: document.getElementById('cd-mins'),
+    secs: document.getElementById('cd-secs')
+  };
+
+  function pad(n, len) {
+    var s = String(n);
+    while (s.length < len) s = '0' + s;
+    return s;
+  }
+
+  function tick() {
+    var diff = target.getTime() - Date.now();
+    if (diff <= 0) {
+      if (cd) cd.hidden = true;
+      if (cdDone) cdDone.hidden = false;
+      return false;
+    }
+    var total = Math.floor(diff / 1000);
+    var d = Math.floor(total / 86400); total -= d * 86400;
+    var h = Math.floor(total / 3600);  total -= h * 3600;
+    var m = Math.floor(total / 60);    total -= m * 60;
+    var s = total;
+
+    cells.days.textContent = pad(d, 2);
+    cells.hours.textContent = pad(h, 2);
+    cells.mins.textContent = pad(m, 2);
+    cells.secs.textContent = pad(s, 2);
+    return true;
+  }
+
+  if (tick()) {
+    var timer = setInterval(function () {
+      if (!tick()) clearInterval(timer);
+    }, 1000);
+  }
+
+  /* ---------------- Maps link: Apple on Apple devices, Google elsewhere ---------------- */
+  var mapLink = document.getElementById('map-link');
+  if (mapLink) {
+    var query = 'Maverick Creek Villas, 15651 Chase Hill Blvd';
+    var ua = navigator.userAgent || '';
+    var isApple = /iPhone|iPad|iPod|Macintosh/.test(ua);
+    mapLink.href = isApple
+      ? 'https://maps.apple.com/?q=' + encodeURIComponent(query)
+      : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
+  }
+})();
+</script>
+</body>
+</html>
